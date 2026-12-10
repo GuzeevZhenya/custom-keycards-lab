@@ -1,0 +1,16 @@
+{
+    "LootTable": [
+        {
+            "SpawnChance": 90,
+            "VariantsClassNames": ["WaterBottle", "SodaCan_Cola"],
+            "MinAmount": 1,
+            "MaxAmount": 2,
+            "MinQuantity": 100,
+            "MaxQuantity": 1000,
+            "MinHealth": 80,
+            "MaxHealth": 100,
+            "Attachments": [],
+            "Cargo": []
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "Enabled": 0,
+    "ItemRenames": [
+        {
+            "ItemClassName": "NSg_KeyCard_Agro",
+            "ItemNewName": "Карта Агропрома",
+            "ItemNewDescription": "Открывает данж Агропрома"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "LootTable": [
+        {
+            "SpawnChance": 25,
+            "VariantsClassNames": ["AKM"],
+            "MinAmount": 1,
+            "MaxAmount": 1,
+            "MinQuantity": -1,
+            "MaxQuantity": -1,
+            "MinHealth": 50,
+            "MaxHealth": 100,
+            "Attachments": [],
+            "Cargo": []
+        }
+    ]
+}

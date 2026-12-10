@@ -1,0 +1,16 @@
+{
+  "name": "custom-keycards-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сборщик локаций, тиров и лута для мода DayZ Custom Keycards",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs",
+    "scan": "node cli.mjs scan",
+    "validate": "node cli.mjs validate"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

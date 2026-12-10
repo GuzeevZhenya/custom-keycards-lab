@@ -1,0 +1,29 @@
+{
+    "LootTable": [
+        {
+            "SpawnChance": 50,
+            "VariantsClassNames": ["M4A1", "M4A1_Green"],
+            "MinAmount": 1,
+            "MaxAmount": 1,
+            "MinQuantity": 0,
+            "MaxQuantity": 1,
+            "MinHealth": 40,
+            "MaxHealth": 100,
+            "Attachments": [
+                {
+                    "SpawnChance": 100,
+                    "VariantsClassNames": ["Mag_STANAG_30Rnd"],
+                    "MinAmount": 1,
+                    "MaxAmount": 1,
+                    "MinQuantity": 5,
+                    "MaxQuantity": 30,
+                    "MinHealth": 100,
+                    "MaxHealth": 100,
+                    "Attachments": [],
+                    "Cargo": []
+                }
+            ],
+            "Cargo": []
+        }
+    ]
+}

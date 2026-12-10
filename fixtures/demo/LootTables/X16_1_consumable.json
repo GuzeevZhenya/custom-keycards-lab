@@ -1,0 +1,16 @@
+{
+    "LootTable": [
+        {
+            "SpawnChance": 100,
+            "VariantsClassNames": ["BandageDressing"],
+            "MinAmount": 1,
+            "MaxAmount": 3,
+            "MinQuantity": -1,
+            "MaxQuantity": -1,
+            "MinHealth": 100,
+            "MaxHealth": 100,
+            "Attachments": [],
+            "Cargo": []
+        }
+    ]
+}

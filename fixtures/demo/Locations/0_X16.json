@@ -1,0 +1,48 @@
+{
+    "LocationName": "Laboratory X16",
+    "KeycardDoors": [
+        {
+            "ClassName": "evg_gate_Wall1",
+            "Position": [3000, 20, 4000],
+            "Orientation": [-90, 0, 0],
+            "Scale": 1,
+            "AutoCloseTime": 3600,
+            "ItemsToOpen": ["NSg_KeyCard_X16", "evg_keycards_All"],
+            "DamageToItem": 100,
+            "OpenSound": 1,
+            "ErrorSound": 1,
+            "CloseSound": 1,
+            "AlarmSound": 0,
+            "AlarmSoundSetName": "CK_KeycardAlarm_SoundSet",
+            "AlarmPositions": [[0, 0, 0]],
+            "Notification": 1,
+            "NotificationLocationName": "X16",
+            "NotificationText": "Лаба открыта: %1",
+            "NotificationTime": 15,
+            "LootCrates": [
+                {
+                    "ClassName": "evg_WoodenCrate_05",
+                    "Position": [3010, 20, 4010],
+                    "Orientation": [0, 0, 0],
+                    "SpawnChance": 100,
+                    "SpawnType": 2,
+                    "UnlockTime": 1,
+                    "ItemsToOpen": ["Crowbar"],
+                    "DamageToItem": 5,
+                    "LootTableNames": ["X16_1", "0_DefaultLootTable"]
+                },
+                {
+                    "ClassName": "evg_SmallCrate_01",
+                    "Position": [3020, 20, 4020],
+                    "Orientation": [10, 0, 0],
+                    "SpawnChance": 100,
+                    "SpawnType": 2,
+                    "UnlockTime": 1,
+                    "ItemsToOpen": ["Crowbar"],
+                    "DamageToItem": 5,
+                    "LootTableNames": ["X16_1_consumable"]
+                }
+            ]
+        }
+    ]
+}

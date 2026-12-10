@@ -1,0 +1,40 @@
+{
+    "LocationName": "Yard buildings",
+    "KeycardBuildings": [
+        {
+            "BuildingClassName": "Land_Mil_Barracks5",
+            "BuildingPosition": [8000, 20, 8000],
+            "BuildingDoors": [
+                {
+                    "DoorId": 0,
+                    "AutoCloseTime": 60,
+                    "ItemsToOpen": ["evg_keycards_Red"],
+                    "DamageToItem": 30,
+                    "OpenSound": 1,
+                    "ErrorSound": 1,
+                    "CloseSound": 1,
+                    "AlarmSound": 0,
+                    "AlarmSoundSetName": "CK_KeycardAlarm_SoundSet",
+                    "AlarmPositions": [[0, 0, 0]],
+                    "Notification": 0,
+                    "NotificationLocationName": "Yard",
+                    "NotificationText": "Дверь открыта: %1",
+                    "NotificationTime": 15,
+                    "LootCrates": [
+                        {
+                            "ClassName": "evg_MediumCrate_01",
+                            "Position": [8001, 20, 8001],
+                            "Orientation": [0, 0, 0],
+                            "SpawnChance": 50,
+                            "SpawnType": 0,
+                            "UnlockTime": 5,
+                            "ItemsToOpen": ["Lockpick"],
+                            "DamageToItem": 25,
+                            "LootTableNames": ["0_DefaultLootTable"]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
